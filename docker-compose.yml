@@ -1,0 +1,9 @@
+services:    
+  php:
+    container_name: my_php_container__
+    build:
+      context: ./php
+      dockerfile: ./php.Dockerfile
+    volumes:
+      - ./php/main.php:/usr/src/myapp/main.php
+      - ./php/composer.json:/usr/src/myapp/composer.json
